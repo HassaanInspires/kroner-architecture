@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monograph — KRONER &amp; SØN Architecture</title>
+  <meta name="description" content="Detailed architectural monograph, structural systems, and material specifications by Kroner & Søn.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/kroner.css">
+</head>
+<body>
+  <div class="arch-curtain" aria-hidden="true"></div>
+
+  <header class="site-header is-solid">
+    <div class="container header-row">
+      <a href="index.html" class="brand-wordmark">KRONER &amp; SØN</a>
+      <nav class="header-nav" aria-label="Primary Navigation">
+        <a href="projects.html">Works</a>
+        <a href="monograph.html?id=fjord-house" class="is-active">Monograph</a>
+        <a href="practice.html">Practice</a>
+        <a href="inquire.html">Inquire</a>
+      </nav>
+      <a href="inquire.html" class="header-cta">Commission</a>
+      <button type="button" class="mobile-toggle" data-mobile-toggle aria-expanded="false" aria-controls="mobileDrawer">Menu</button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer">
+    <nav class="mobile-drawer-nav" aria-label="Mobile Navigation">
+      <a href="index.html">Home <span>00</span></a>
+      <a href="projects.html">Selected Works <span>01</span></a>
+      <a href="monograph.html?id=fjord-house">Monograph <span>02</span></a>
+      <a href="practice.html">Practice <span>03</span></a>
+      <a href="inquire.html">Commission <span>04</span></a>
+    </nav>
+    <div class="t-mono" style="color:rgba(242,239,233,0.55);">COPENHAGEN · ZURICH · EST. 2014</div>
+  </div>
+
+  <main>
+    <section class="page-top" style="border-bottom:none;">
+      <div class="container">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem;">
+          <span class="t-mono" id="mLabel">MONOGRAPH 01 / RESIDENTIAL</span>
+          <div class="filter-pills">
+            <a href="monograph.html?id=fjord-house" class="arch-pill" data-m-link="fjord-house">01 Fjord House</a>
+            <a href="monograph.html?id=kunsthalle" class="arch-pill" data-m-link="kunsthalle">02 Kunsthalle</a>
+            <a href="monograph.html?id=larch-pavilion" class="arch-pill" data-m-link="larch-pavilion">03 Pavilion</a>
+            <a href="monograph.html?id=nordic-bath" class="arch-pill" data-m-link="nordic-bath">04 Thermal Baths</a>
+          </div>
+        </div>
+
+        <h1 class="page-title" id="mTitle" style="margin-top:1.25rem;">Aurland Fjord House</h1>
+
+        <div class="spec-table">
+          <div class="spec-cell">
+            <span class="t-mono">LOCATION</span>
+            <div id="mLocation" style="margin-top:0.35rem; font-weight:500;">Aurland, Norway</div>
+          </div>
+          <div class="spec-cell">
+            <span class="t-mono">COORDINATES</span>
+            <div id="mCoords" style="margin-top:0.35rem; font-family:var(--font-mono); font-size:0.88rem;">60.9052° N</div>
+          </div>
+          <div class="spec-cell">
+            <span class="t-mono">FLOOR AREA</span>
+            <div id="mArea" style="margin-top:0.35rem; font-weight:500;">340 m²</div>
+          </div>
+          <div class="spec-cell">
+            <span class="t-mono">COMPLETION</span>
+            <div id="mYear" style="margin-top:0.35rem; font-weight:500;">2026</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-bottom:clamp(4rem, 7vw, 6rem); border-bottom:1px solid var(--border);">
+      <div class="container">
+        <div style="overflow:hidden; aspect-ratio:16/9; background:var(--bg-alt);">
+          <img id="mImage" src="assets/images/fjord-house.jpg" alt="Project photograph" style="height:100%; object-fit:cover;">
+        </div>
+
+        <div class="manifesto-grid" style="margin-top:4rem;">
+          <div>
+            <span class="t-mono">01 / SPATIAL NARRATIVE</span>
+            <h2 class="t-display" style="font-size:2.2rem; margin-top:0.5rem;">Site &amp; Structure</h2>
+            <p class="t-mono" id="mStructure" style="margin-top:1rem; color:var(--ink-secondary);"></p>
+          </div>
+          <div class="manifesto-body">
+            <p id="mSummary" style="font-size:1.08rem; color:var(--ink);"></p>
+            <p id="mNarrative"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Material Specification Explorer -->
+    <section class="arch-section">
+      <div class="container">
+        <span class="t-mono">02 / MATERIAL SPECIFICATION</span>
+        <h2 class="t-display" style="font-size:clamp(2.1rem, 3.2vw, 3.2rem); margin-top:0.4rem;">Tectonic Palette</h2>
+
+        <div class="material-panel">
+          <div class="material-tabs" id="materialTabs"></div>
+          <div class="material-detail">
+            <div>
+              <span class="t-mono" id="matCode">TIM-01</span>
+              <h3 class="t-display" id="matName" style="font-size:2.4rem; margin-top:0.4rem;">Charred Nordic Pine</h3>
+              <p class="t-mono" id="matOrigin" style="margin-top:0.4rem; color:var(--accent);">ORIGIN: TELEMARK, NORWAY</p>
+            </div>
+            <p id="matNotes" style="color:var(--ink-secondary); font-size:1.02rem; max-width:48ch;"></p>
+            <div>
+              <a href="inquire.html" class="btn-dark">Request Material Dossier →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-headline">Building permanence with quiet precision.</h2>
+          <a href="inquire.html" class="link-underline" style="color:var(--ink-light);">Initiate a Project Inquiry →</a>
+        </div>
+        <div class="footer-col">
+          <h4>Copenhagen</h4>
+          <p>Bredgade 45, 3. sal</p>
+          <p>1260 København K, Denmark</p>
+        </div>
+        <div class="footer-col">
+          <h4>Zurich</h4>
+          <p>Talstrasse 82</p>
+          <p>8001 Zürich, Switzerland</p>
+        </div>
+      </div>
+      <div class="footer-base">
+        <span>© 2026 KRONER &amp; SØN ARKITEKTER APS</span>
+        <span>COPENHAGEN · ZURICH</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="assets/js/monographs.js"></script>
+  <script src="assets/js/kroner-motion.js"></script>
+  <script>
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+      const id = params.get("id") || "fjord-house";
+      const proj = window.KRONER_PROJECTS[id] || window.KRONER_PROJECTS["fjord-house"];
+
+      document.querySelectorAll("[data-m-link]").forEach((el) => {
+        el.classList.toggle("is-active", el.getAttribute("data-m-link") === proj.id);
+      });
+
+      document.title = `${proj.title} — KRONER & SØN`;
+      document.getElementById("mLabel").textContent = `MONOGRAPH ${proj.num} / ${proj.category.toUpperCase()}`;
+      document.getElementById("mTitle").textContent = proj.title;
+      document.getElementById("mLocation").textContent = proj.location;
+      document.getElementById("mCoords").textContent = proj.coordinates;
+      document.getElementById("mArea").textContent = proj.area;
+      document.getElementById("mYear").textContent = proj.year;
+      document.getElementById("mImage").src = proj.image;
+      document.getElementById("mImage").alt = proj.title;
+      document.getElementById("mStructure").textContent = proj.structure;
+      document.getElementById("mSummary").textContent = proj.summary;
+      document.getElementById("mNarrative").textContent = proj.narrative;
+
+      const tabsEl = document.getElementById("materialTabs");
+      function selectMaterial(idx) {
+        const mat = proj.materials[idx];
+        tabsEl.querySelectorAll(".material-tab").forEach((b, i) => b.classList.toggle("is-active", i === idx));
+        document.getElementById("matCode").textContent = mat.code;
+        document.getElementById("matName").textContent = mat.name;
+        document.getElementById("matOrigin").textContent = `ORIGIN: ${mat.origin.toUpperCase()}`;
+        document.getElementById("matNotes").textContent = mat.notes;
+      }
+
+      tabsEl.innerHTML = proj.materials
+        .map(
+          (m, idx) => `
+          <button type="button" class="material-tab ${idx === 0 ? "is-active" : ""}" data-mat-idx="${idx}">
+            <span style="font-weight:500;">${m.name}</span>
+            <span class="t-mono">${m.code.split("·")[0].trim()}</span>
+          </button>`
+        )
+        .join("");
+
+      tabsEl.querySelectorAll(".material-tab").forEach((btn) => {
+        btn.addEventListener("click", () => selectMaterial(Number(btn.getAttribute("data-mat-idx"))));
+      });
+      selectMaterial(0);
+    })();
+  </script>
+</body>
+</html>

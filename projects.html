@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selected Works — KRONER &amp; SØN Architecture</title>
+  <meta name="description" content="Architectural archive of residential, cultural, and pavilion commissions by Kroner & Søn.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/kroner.css">
+</head>
+<body>
+  <div class="arch-curtain" aria-hidden="true"></div>
+
+  <header class="site-header is-solid">
+    <div class="container header-row">
+      <a href="index.html" class="brand-wordmark">KRONER &amp; SØN</a>
+      <nav class="header-nav" aria-label="Primary Navigation">
+        <a href="projects.html" class="is-active">Works</a>
+        <a href="monograph.html?id=fjord-house">Monograph</a>
+        <a href="practice.html">Practice</a>
+        <a href="inquire.html">Inquire</a>
+      </nav>
+      <a href="inquire.html" class="header-cta">Commission</a>
+      <button type="button" class="mobile-toggle" data-mobile-toggle aria-expanded="false" aria-controls="mobileDrawer">Menu</button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer">
+    <nav class="mobile-drawer-nav" aria-label="Mobile Navigation">
+      <a href="index.html">Home <span>00</span></a>
+      <a href="projects.html">Selected Works <span>01</span></a>
+      <a href="monograph.html?id=fjord-house">Monograph <span>02</span></a>
+      <a href="practice.html">Practice <span>03</span></a>
+      <a href="inquire.html">Commission <span>04</span></a>
+    </nav>
+    <div class="t-mono" style="color:rgba(242,239,233,0.55);">COPENHAGEN · ZURICH · EST. 2014</div>
+  </div>
+
+  <main>
+    <section class="page-top">
+      <div class="container">
+        <span class="t-mono">ARCHIVE / 2024—2026</span>
+        <h1 class="page-title">Selected Works</h1>
+      </div>
+    </section>
+
+    <section class="arch-section" style="padding-top:2rem;">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-pills" role="group" aria-label="Filter projects">
+            <button type="button" class="arch-pill is-active" data-filter="all">All (04)</button>
+            <button type="button" class="arch-pill" data-filter="Residential">Residential</button>
+            <button type="button" class="arch-pill" data-filter="Cultural">Cultural</button>
+            <button type="button" class="arch-pill" data-filter="Pavilion">Pavilion</button>
+          </div>
+          <div class="filter-pills" role="group" aria-label="Layout toggle">
+            <button type="button" class="arch-pill is-active" id="btnGrid">Grid</button>
+            <button type="button" class="arch-pill" id="btnIndex">Index</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <a href="monograph.html?id=fjord-house" class="arch-card" data-category="Residential">
+            <div class="arch-card-img">
+              <img src="assets/images/fjord-house.jpg" alt="Aurland Fjord House">
+            </div>
+            <div>
+              <div class="arch-card-head">
+                <h2>Aurland Fjord House</h2>
+                <span class="t-mono">2026</span>
+              </div>
+              <span class="t-mono">RESIDENTIAL · AURLAND, NORWAY · 340 M²</span>
+            </div>
+          </a>
+
+          <a href="monograph.html?id=kunsthalle" class="arch-card" data-category="Cultural">
+            <div class="arch-card-img">
+              <img src="assets/images/kunsthalle.jpg" alt="Kunsthalle Limmat">
+            </div>
+            <div>
+              <div class="arch-card-head">
+                <h2>Kunsthalle Limmat</h2>
+                <span class="t-mono">2025</span>
+              </div>
+              <span class="t-mono">CULTURAL · ZURICH, SWITZERLAND · 2,850 M²</span>
+            </div>
+          </a>
+
+          <a href="monograph.html?id=larch-pavilion" class="arch-card" data-category="Pavilion">
+            <div class="arch-card-img">
+              <img src="assets/images/larch-pavilion.jpg" alt="Lyngby Lake Pavilion">
+            </div>
+            <div>
+              <div class="arch-card-head">
+                <h2>Lyngby Lake Pavilion</h2>
+                <span class="t-mono">2026</span>
+              </div>
+              <span class="t-mono">PAVILION · LYNGBY, DENMARK · 145 M²</span>
+            </div>
+          </a>
+
+          <a href="monograph.html?id=nordic-bath" class="arch-card" data-category="Cultural">
+            <div class="arch-card-img">
+              <img src="assets/images/nordic-bath.jpg" alt="Vesterhavet Thermal Baths">
+            </div>
+            <div>
+              <div class="arch-card-head">
+                <h2>Vesterhavet Thermal Baths</h2>
+                <span class="t-mono">2025</span>
+              </div>
+              <span class="t-mono">CULTURAL · RIBE, DENMARK · 1,120 M²</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-headline">Building permanence with quiet precision.</h2>
+          <a href="inquire.html" class="link-underline" style="color:var(--ink-light);">Initiate a Project Inquiry →</a>
+        </div>
+        <div class="footer-col">
+          <h4>Copenhagen</h4>
+          <p>Bredgade 45, 3. sal</p>
+          <p>1260 København K, Denmark</p>
+        </div>
+        <div class="footer-col">
+          <h4>Zurich</h4>
+          <p>Talstrasse 82</p>
+          <p>8001 Zürich, Switzerland</p>
+        </div>
+      </div>
+      <div class="footer-base">
+        <span>© 2026 KRONER &amp; SØN ARKITEKTER APS</span>
+        <span>COPENHAGEN · ZURICH</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="assets/js/kroner-motion.js"></script>
+  <script>
+    (function () {
+      const pills = document.querySelectorAll("[data-filter]");
+      const cards = document.querySelectorAll(".arch-card");
+      const grid = document.getElementById("projectsGrid");
+      const btnGrid = document.getElementById("btnGrid");
+      const btnIndex = document.getElementById("btnIndex");
+
+      pills.forEach((pill) => {
+        pill.addEventListener("click", () => {
+          pills.forEach((p) => p.classList.remove("is-active"));
+          pill.classList.add("is-active");
+          const cat = pill.getAttribute("data-filter");
+          cards.forEach((c) => {
+            c.classList.toggle("is-hidden", cat !== "all" && c.getAttribute("data-category") !== cat);
+          });
+        });
+      });
+
+      btnGrid.addEventListener("click", () => {
+        grid.classList.remove("is-index");
+        btnGrid.classList.add("is-active");
+        btnIndex.classList.remove("is-active");
+      });
+      btnIndex.addEventListener("click", () => {
+        grid.classList.add("is-index");
+        btnIndex.classList.add("is-active");
+        btnGrid.classList.remove("is-active");
+      });
+    })();
+  </script>
+</body>
+</html>
